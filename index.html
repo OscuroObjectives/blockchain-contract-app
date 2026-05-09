@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Blockchain Contract</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Blockchain Contract</h1>
+
+        <button onclick="connectWallet()">
+            Connect MetaMask
+        </button>
+
+        <h2>Contract Text</h2>
+
+        <div id="contractText">
+            Loading...
+        </div>
+
+        <br>
+
+        <button onclick="signContract()">
+            Sign Contract
+        </button>
+
+        <input
+            type="text"
+            id="walletInput"
+            placeholder="Wallet Address"
+        >
+
+        <button onclick="verifySignature()">
+            Verify Signature
+        </button>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
